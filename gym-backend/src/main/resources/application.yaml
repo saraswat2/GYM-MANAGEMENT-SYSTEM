@@ -1,24 +1,24 @@
 server:
   port: 9999
+
 spring:
   datasource:
-    url: jdbc:h2:mem:gymdb
-    username: sa
-    password: 
-    driver-class-name: org.h2.Driver
-
-  h2:
-    console:
-      enabled: true
-      path: /h2-console
+    url: jdbc:postgresql://localhost:5432/gymdb
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
-      ddl-auto: create-drop
+      ddl-auto: update
     show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
 
   # Memory optimization settings
   main:
-    lazy-initialization: true
+    lazy-initialization: false
   jmx:
     enabled: false

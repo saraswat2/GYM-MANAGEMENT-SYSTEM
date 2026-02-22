@@ -17,9 +17,7 @@ public class DataInitializer {
             UserRepository userRepository,
             PlanRepository planRepository,
             MemberRepository memberRepository,
-            TrainerRepository trainerRepository,
-            AttendanceRepository attendanceRepository,
-            PaymentRepository paymentRepository) {
+            TrainerRepository trainerRepository) {
         return args -> {
             // Initialize admin user
             if (userRepository.findByUsername("admin").isEmpty()) {

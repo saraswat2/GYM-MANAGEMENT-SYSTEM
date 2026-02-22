@@ -97,7 +97,7 @@
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
 				<configuration>
-					<jvmArguments>-Xmx128m -Xms64m -XX:MaxMetaspaceSize=64m -XX:+UseSerialGC</jvmArguments>
+					<mainClass>com.in.GymManagementSystem.GymManagementSystemApplication</mainClass>
 					<excludes>
 						<exclude>
 							<groupId>org.projectlombok</groupId>
